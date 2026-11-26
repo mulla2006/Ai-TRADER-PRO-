@@ -1,4 +1,4 @@
-# Venue adapter plan — demo only
+# Venue adapter plan — real account 
 
 ## Binance Spot
 - Use Spot Testnet credentials and the testnet REST/WebSocket endpoints from current Binance documentation.
